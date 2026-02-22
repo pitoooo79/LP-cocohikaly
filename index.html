@@ -1,0 +1,369 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ==============================
+         SEOの基本設定
+         title と description は検索結果に影響します
+         ============================== -->
+    <title>cohilyができること | ママと子どもに寄り添う、やさしい完全手編みニット</title>
+    <meta
+      name="description"
+      content="cohilyは、ママと子どもに寄り添う完全手編みニットブランド。子供服・帽子・マフラーなど、オーダーで世界にひとつのやさしい編み物をお届けします。"
+    />
+
+    <!-- ==============================
+         OGP設定（SNSシェア時の表示）
+         og:image は画像URLに差し替えてください
+         ============================== -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="cohily | やさしい完全手編みニット" />
+    <meta
+      property="og:description"
+      content="子供服・小物を完全手編みで。サイズ調整やカラー相談も可能です。"
+    />
+    <meta property="og:url" content="https://example.com/" />
+    <meta property="og:image" content="https://via.placeholder.com/1200x630?text=cohily" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- ==============================
+         ヘッダー（ページ上部）
+         ブランド名変更箇所：.brand-logo の文字
+         ============================== -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <!-- ★ブランド名変更箇所 -->
+        <a href="#top" class="brand-logo">cohily</a>
+
+        <nav class="nav">
+          <a href="#about">想い</a>
+          <a href="#products">商品</a>
+          <a href="#flow">オーダー</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- ==============================
+           ファーストビュー！
+           CTA変更箇所：2つのボタン文言・リンク
+           BASEリンク変更箇所：example.com/base
+           ============================== -->
+      <section class="hero section">
+        <div class="hero-ambient" aria-hidden="true">
+          <span class="ambient-blob ambient-blob-a"></span>
+          <span class="ambient-blob ambient-blob-b"></span>
+          <span class="ambient-blob ambient-blob-c"></span>
+        </div>
+
+        <div class="container hero-inner reveal">
+          <div class="hero-copy">
+            <p class="hero-label">完全手編み / 子供服・小物</p>
+            <h1>
+              ママと子どもに寄り添う、<br />
+              <span class="hero-keyword-wrap">
+                <span
+                  id="heroKeyword"
+                  class="hero-keyword"
+                  data-words="やさしい手編み,ぴったりサイズ,世界にひとつ"
+                  >やさしい手編み</span
+                >
+              </span>
+              を毎日に。
+            </h1>
+            <p class="hero-text">
+              cohilyは、ひと目ずつ丁寧に編むニットブランド。<br />
+              サイズ調整やカラー相談もできる、世界にひとつの一着をお届けします。
+            </p>
+
+            <div class="cta-row">
+              <!-- ★CTA変更箇所（オーダー導線） -->
+              <a href="#order-form" class="btn btn-primary">オーダー相談をする</a>
+              <!-- ★BASEリンク変更箇所 -->
+              <a href="https://example.com/base" target="_blank" rel="noopener" class="btn btn-secondary"
+                >BASEで購入する</a
+              >
+            </div>
+
+            <div class="hero-stat-row">
+              <p><strong>100% 手編み</strong><span>ひと目ずつ制作</span></p>
+              <p><strong>最短 約1週間</strong><span>通常納期の目安</span></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 共感セクション -->
+      <section id="about" class="section section-soft reveal">
+        <div class="container">
+          <h2>こんなお悩み、ありませんか？</h2>
+          <div class="grid-2">
+            <article class="card">
+              <h3>既製品だとサイズが合いにくい</h3>
+              <p>成長中の子どもには、少しのサイズ差が着心地に直結します。</p>
+            </article>
+            <article class="card">
+              <h3>肌ざわりや素材が気になる</h3>
+              <p>毎日着るものだからこそ、やさしい風合いを選びたい。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 解決策 -->
+      <section class="section reveal">
+        <div class="container">
+          <h2>cohilyができること</h2>
+          <p class="lead">
+            完全手編みだから、サイズ・カラー・雰囲気まで、あなたの希望に寄り添って仕立てられます。
+          </p>
+        </div>
+      </section>
+
+      <!-- 特徴紹介 -->
+      <section class="section reveal">
+        <div class="container">
+          <h2>3つの特徴</h2>
+          <div class="grid-3">
+            <article class="card">
+              <h3>完全手編み</h3>
+              <p>機械編みにはない、あたたかな表情とやさしい着心地。</p>
+            </article>
+            <article class="card">
+              <h3>サイズ調整OK</h3>
+              <p>お子さまの体型に合わせて、長く使える一着に。</p>
+            </article>
+            <article class="card">
+              <h3>カラー相談OK</h3>
+              <p>普段のお洋服や好みに合わせた配色をご提案します。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 商品カテゴリ -->
+      <section id="products" class="section section-soft reveal">
+        <div class="container">
+          <h2>商品カテゴリ</h2>
+          <div class="grid-3">
+            <article class="card product-card">
+              <!-- 画像差し替え箇所（商品カテゴリ画像） -->
+              <img src="./images/商品１.png" alt="子供服" />
+              <h3>ニット子供服</h3>
+              <p>セーター、ベストなど（目安 5,000円〜10,000円）</p>
+            </article>
+            <article class="card product-card">
+              <img src="./images/商品２.png" alt="帽子" />
+              <h3>帽子</h3>
+              <p>季節に合わせて素材提案（目安 3,000円〜6,000円）</p>
+            </article>
+            <article class="card product-card">
+              <img src="./images/商品３.png" alt="小物" />
+              <h3>マフラー・小物</h3>
+              <p>ギフトにも人気（目安 3,000円〜8,000円）</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 納期説明 -->
+      <section class="section reveal">
+        <div class="container">
+          <h2>お届けの目安</h2>
+          <p class="lead">
+            通常は<strong>約1週間</strong>でお届けしています。<br />
+            ご注文状況により前後する場合があるため、混雑時はご相談しながら進めます。
+          </p>
+        </div>
+      </section>
+
+      <!-- 中盤CTA -->
+      <section class="section cta-band reveal">
+        <div class="container">
+          <h2>オーダーも、すぐ購入も。どちらも選べます。</h2>
+          <div class="cta-row">
+            <!-- ★CTA変更箇所 -->
+            <a href="#order-form" class="btn btn-primary">サイズ・カラーを相談する</a>
+            <!-- ★BASEリンク変更箇所 -->
+            <a href="https://example.com/base" target="_blank" rel="noopener" class="btn btn-secondary"
+              >BASEで商品を見る</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- オーダーの流れ -->
+      <section id="flow" class="section reveal">
+        <div class="container">
+          <h2>オーダーの流れ</h2>
+          <ol class="flow-list">
+            <li><strong>1.</strong> フォームからご希望を送信</li>
+            <li><strong>2.</strong> サイズ・カラーなどを確認</li>
+            <li><strong>3.</strong> 制作スタート（完全手編み）</li>
+            <li><strong>4.</strong> 完成後にお届け</li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- お客様の声（スライダー） -->
+      <section class="section section-soft reveal">
+        <div class="container">
+          <h2>お客様の声</h2>
+          <div class="voice-slider" aria-label="お客様の声スライダー">
+            <div class="voice-track">
+              <article class="voice-slide is-active">
+                <p>「サイズ相談が丁寧で安心。子どもが毎日着たがります！」</p>
+                <span>30代 ママ</span>
+              </article>
+              <article class="voice-slide">
+                <p>「写真以上にかわいくて、手編みの温かさを感じました。」</p>
+                <span>20代 ママ</span>
+              </article>
+              <article class="voice-slide">
+                <p>「ギフトで喜ばれました。色の相談ができるのが嬉しいです。」</p>
+                <span>40代 ママ</span>
+              </article>
+            </div>
+            <div class="slider-controls">
+              <button class="slider-btn" id="prevVoice" aria-label="前へ">←</button>
+              <div class="slider-dots" id="sliderDots"></div>
+              <button class="slider-btn" id="nextVoice" aria-label="次へ">→</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="section reveal">
+        <div class="container">
+          <h2>よくある質問</h2>
+          <div class="faq-list">
+            <article class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                何歳向けのサイズに対応していますか？
+              </button>
+              <div class="faq-answer">
+                <p>乳幼児〜小学生向けまで対応しています。詳しくはご相談ください。</p>
+              </div>
+            </article>
+            <article class="faq-item">
+              <button class="faq-question" aria-expanded="false">洗濯はできますか？</button>
+              <div class="faq-answer">
+                <p>素材に合わせたお手入れ方法を、納品時にご案内しています。</p>
+              </div>
+            </article>
+            <article class="faq-item">
+              <button class="faq-question" aria-expanded="false">急ぎ対応はできますか？</button>
+              <div class="faq-answer">
+                <p>制作状況により可能な場合があります。まずは希望日をご相談ください。</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 作り手紹介 -->
+      <section class="section section-soft reveal">
+        <div class="container maker">
+          <!-- 画像差し替え箇所（作り手画像） -->
+          <img src="./images/作り手画像.png" alt="作り手の写真" />
+          <div>
+            <h2>作り手について</h2>
+            <p>
+              子育て中のママ目線を大切に、毎日の「着せやすい」「使いやすい」を考えながら制作しています。<br />
+              親子の時間が少しやさしくなる編み物を、ひとつずつ丁寧にお届けします。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 終盤CTA + オーダーフォーム -->
+      <section id="order-form" class="section reveal">
+        <div class="container">
+          <h2>オーダー相談フォーム</h2>
+          <p class="lead">まずはお気軽にご希望をお聞かせください。</p>
+
+          <div class="cta-row form-cta">
+            <!-- ★CTA変更箇所 -->
+            <a href="#orderForm" class="btn btn-primary">このままフォーム送信へ</a>
+            <!-- ★BASEリンク変更箇所 -->
+            <a href="https://example.com/base" target="_blank" rel="noopener" class="btn btn-secondary"
+              >先にBASEで見る</a
+            >
+          </div>
+
+          <form id="orderForm" class="order-form" novalidate>
+            <div class="form-grid">
+              <label>
+                お名前 <span class="required">※必須</span>
+                <input type="text" name="name" required placeholder="例：山田 花子" />
+                <small class="error-message"></small>
+              </label>
+
+              <label>
+                メール <span class="required">※必須</span>
+                <input type="email" name="email" required placeholder="example@mail.com" />
+                <small class="error-message"></small>
+              </label>
+
+              <label>
+                希望アイテム
+                <select name="item">
+                  <option value="子供服">子供服</option>
+                  <option value="帽子">帽子</option>
+                  <option value="マフラー">マフラー</option>
+                  <option value="小物">小物</option>
+                  <option value="相談したい">相談したい</option>
+                </select>
+              </label>
+
+              <label>
+                サイズ
+                <input type="text" name="size" placeholder="例：100cm / 頭囲52cm など" />
+              </label>
+
+              <label>
+                カラー
+                <input type="text" name="color" placeholder="例：生成り、くすみピンク" />
+              </label>
+
+              <label class="full">
+                ご要望
+                <textarea name="request" rows="5" placeholder="使いたい季節や予算感など"></textarea>
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary submit-btn">
+              <span class="btn-text">送信する</span>
+              <span class="btn-loading" aria-hidden="true">送信中...</span>
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- フッター -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© cohily</p>
+        <div class="sns-links">
+          <!-- SNSリンク差し替え箇所 -->
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="X">X</a>
+          <a href="#" aria-label="LINE">LINE</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- トースト通知表示エリア（JSで成功/失敗を表示） -->
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
